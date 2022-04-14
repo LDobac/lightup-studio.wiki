@@ -32,7 +32,6 @@
 - [인스펙터 윈도우(Inspector Window)](#인스펙터-윈도우inspector-window)
 - [에셋 윈도우(Assets Window)](#에셋-윈도우assets-window)
 - [프리셋 윈도우(Presets Window)](#프리셋-윈도우presets-window)
-- [게임 설정 윈도우(Game Settings Window)](#게임-설정-윈도우game-settings-window)
 - [계층 윈도우(Hierarchy Window)](#계층-윈도우hierarchy-window)
 
 ## 프로젝트(Project)
@@ -105,12 +104,29 @@
 화면에 게임 씬을 렌더링하고 물리를 시물레이션한다. 본 프로젝트에서는 [Babylon.js](https://www.babylonjs.com/) 게임 엔진을 사용한다.
 
 ## 비주얼 에디터(Visaul Editor)
-## 비주얼 에디터 캔버스(Visual Editor Canvas)
+![Visual Editor Image](https://raw.githubusercontent.com/LDobac/lightup-studio/master/docs/visual-editor.png)
+
 ## 게임 모듈 리스트(Game Module List)
+![Game Module List Image](https://raw.githubusercontent.com/LDobac/lightup-studio/master/docs/visual-editor-module-list.png)
+
 ## 코드 에디터(Code Editor)
+![Code Editor Image](https://raw.githubusercontent.com/LDobac/lightup-studio/master/docs/code-editor.png)
+
 ## 씬 에디터(Scene Editor)
+![Scene Editor Image](https://raw.githubusercontent.com/LDobac/lightup-studio/master/docs/scene-editor.png)
+
 ## 인스펙터 윈도우(Inspector Window)
+![Inspector Window Image](https://raw.githubusercontent.com/LDobac/lightup-studio/master/docs/editor-inspector.png)
+
 ## 에셋 윈도우(Assets Window)
+![Assets Window Image](https://raw.githubusercontent.com/LDobac/lightup-studio/master/docs/editor-assets.png)
+
 ## 프리셋 윈도우(Presets Window)
+![Presets Window Image](https://raw.githubusercontent.com/LDobac/lightup-studio/master/docs/editor-presets.png)
+
 ## 게임 설정 윈도우(Game Settings Window)
+![Game Settings Window Image](https://raw.githubusercontent.com/LDobac/lightup-studio/master/docs/editor-game-settings.png)
+
+
 ## 계층 윈도우(Hierarchy Window)
+![Hierarchy Window Image](https://raw.githubusercontent.com/LDobac/lightup-studio/master/docs/editor-hierarchy.png)
